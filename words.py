@@ -1,2 +1,2 @@
-def shout(text):
+def loud(text):
     return text.upper()
